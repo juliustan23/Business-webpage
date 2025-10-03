@@ -1,0 +1,21 @@
+body
+{
+    background-image: url(contact\ background.jpg);
+     background-position: center;
+background-size: 2000px 1500px;
+}
+h1
+{
+    text-align: center;
+    text-transform: capitalize;
+    text-shadow: 2px 2px blue;
+    color: white;
+}
+p
+{
+    color: white;
+    text-align: center;
+    text-transform: capitalize;
+    text-shadow: 2px 2px purple;
+    font-size: 30;
+}

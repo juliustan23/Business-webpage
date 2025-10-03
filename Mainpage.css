@@ -1,0 +1,31 @@
+table
+{
+color: white;
+    font-size: medium;
+    border-color: black;
+    color: white;
+    text-shadow: 2px 2px black;
+    background-image: url(background\ for\ table.jpg);
+    background-position: center;
+background-size: 2000px 1500px;
+}
+body
+{
+background-image: url(background\ photo.jpg)
+}
+p
+{
+    text-align: center;
+    text-transform: capitalize;
+    color: black;
+    text-shadow: 2px 2px white;
+    font-size: 40;
+    font-family: sans-serif;
+}
+h2
+{
+    text-align: center;
+    text-transform: capitalize;
+    color: black;
+    font-size: 80
+}

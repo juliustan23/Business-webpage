@@ -1,0 +1,12 @@
+h1
+{text-align: center;
+text-transform: capitalize;
+text-shadow: 2px 2px white;
+color: lightpink;
+}
+body
+{
+    background-image: url(Charcoal\ background.jpg);
+    background-position: center;
+background-size: 2000px 1500px;
+}

@@ -1,0 +1,11 @@
+body
+{
+background-image: url(ehe.jpg);
+}
+p
+{
+text-align: center;
+text-transform: capitalize;
+text-shadow: 4px 4px  rgb(73, 14, 48);
+color: rgb(30, 255, 0);
+}
